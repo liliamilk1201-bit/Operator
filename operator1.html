@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width"> 
+    <title>Обчислення відстані</title> 
+    <link href="styleoperator.css" rel="stylesheet" type="text/css" /> 
+</head>
+
+<body>
+    <h1> Обчислити відстань між двома точками з координатами (x1, y1), (x2, y2) </h1> 
+
+    <p id="demo">Введене число:...</p>
+
+    <label>x1</label><input id="x1" type="phone"><br>
+    <label>x2</label><input id="x2" type="phone"><br>
+    <label>y1</label><input id="y1" type="phone"><br>    
+    <label>y2</label><input id="y2" type="phone"><br>
+
+    <button type="button" onclick="myFunction()">Натисни</button>
+  <br>
+
+<script>
+    document.write();
+</script>
+
+  <p id="result">Відстань = </p>
+
+<script>
+    function myFunction() {
+        let valX1 = document.getElementById("x1").value;
+        let valX2 = document.getElementById("x2").value;
+        let valY1 = document.getElementById("y1").value;
+        let valY2 = document.getElementById("y2").value;
+        if (valX1 === "" || valX2 === "" || valY1 === "" || valY2 === "") {
+            alert("заповніть координати для обох точок!");
+            return;
+        }
+        let x1 = parseFloat(valX1);
+        let y1 = parseFloat(valY1);
+        let x2 = parseFloat(valX2);
+        let y2 = parseFloat(valY2);
+        if (isNaN(x1) || isNaN(y1) || isNaN(x2) || isNaN(y2)) {
+            alert("Будь ласка, введіть коректні числа!");
+            return;
+        }
+        let dx = x2 - x1;
+        let dy = y2 - y1;
+        let distance = Math.sqrt((dx ** 2) + (dy ** 2));
+        alert("Відстань = " + distance.toFixed(2));
+        document.getElementById("result").innerHTML = "Відстань = " + distance.toFixed(2);
+        document.getElementById("result").style.color = "blue";
+        console.log("Обчислення завершено");
+    }
+  </script>
+
+</body>
+</html>

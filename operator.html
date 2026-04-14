@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width"> 
+    <title>replit</title> 
+    <link href="styleoperator.css" rel="stylesheet" type="text/css" /> 
+</head>
+
+<body>
+    <h1>Веб-сторінка</h1> 
+
+    <p id="demo">Введене число:...</p>
+
+    <label>x1</label><input id="x1" type="text"><br>
+
+    <label>x2</label><input id="x2" type="phone"><br>
+
+    <button type="button" onclick="myFunction()">Натисни</button>
+    <button type="button" onclick="myFunction()">Привіт</button>
+  <br>
+
+<script>
+    document.write("Тут ми написали document.write до завантаження сторінки");
+</script>
+
+  <p id="demo1">Hello</p>
+
+<script>
+    function myFunction() {
+        let val1 = document.getElementById("x1").value;
+        let val2 = document.getElementById("x2").value;
+        if (val1 === "") {
+            alert("Введіть число!");
+            return;
+        }
+        if (val2 === "") {
+            alert("Введіть число!");
+            return;
+        }
+        let x = parseFloat(val1);
+        let y = parseFloat(val2);
+        if (isNaN(x) || isNaN(y)) {
+            alert("Будь ласка, введіть коректні числа!");
+            return;
+        }
+        let sum = x + y;
+        alert(x);
+        alert(y);
+        alert(sum);
+        alert("Привіт!");
+        document.getElementById("demo1").style.color = "red";
+        document.getElementById("demo1").innerHTML = "Введене число: " + sum;
+        console.log("Обчислення завершено");
+        console.log("Кнопку натиснуто");
+    }
+  </script>
+
+</body>
+</html>
+
